@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>射箭計分</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <button onclick="location.href='index.html'">← 返回首頁</button>
+
+    <h1 id="playerName">選手</h1>
+
+    <div class="total-score">
+        總分：<span id="totalScore">0</span>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>箭號</th>
+                <th>分數</th>
+            </tr>
+        </thead>
+        <tbody id="scoreTable">
+        </tbody>
+    </table>
+
+    <br>
+
+    <button onclick="saveScore()">儲存成績</button>
+
+</div>
+
+<script src="js/player.js"></script>
+
+</body>
+</html>

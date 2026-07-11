@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>匯出成績</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <button onclick="location.href='index.html'">
+        ← 返回首頁
+    </button>
+
+
+    <h1>
+        📄 匯出比賽成績
+    </h1>
+
+
+    <p style="text-align:center;margin:20px 0;">
+        將目前所有選手成績匯出成 Excel 可開啟的 CSV 檔案
+    </p>
+
+
+    <button onclick="exportCSV()">
+        匯出 CSV
+    </button>
+
+
+
+    <table class="table">
+
+        <thead>
+
+            <tr>
+                <th>選手</th>
+                <th>總分</th>
+            </tr>
+
+        </thead>
+
+
+        <tbody id="exportList">
+
+        </tbody>
+
+
+    </table>
+
+
+
+</div>
+
+
+
+<script src="js/export.js"></script>
+
+
+</body>
+
+</html>
